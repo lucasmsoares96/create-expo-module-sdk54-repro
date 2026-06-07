@@ -1,0 +1,25 @@
+$ pnpm dlx create-expo-module@sdk-54 demo-module
+(node:54006) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+
+⠋ Downloading module template from npm⠙ Downloading module template from npm⠹ Downloading module template from npm⠸ Downloading module template from npm⠼ Downloading module template from npm⠴ Downloading module template from npm⠦ Downloading module template from npm⠧ Downloading module template from npm⠇ Downloading module template from npm⠏ Downloading module template from npm⠋ Downloading module template from npm⠙ Downloading module template from npm⠹ Downloading module template from npm⠸ Downloading module template from npm⠼ Downloading module template from npm⠴ Downloading module template from npm⠦ Downloading module template from npm⠧ Downloading module template from npm⠇ Downloading module template from npm⠏ Downloading module template from npm⠋ Downloading module template from npm✔ Downloaded module template from npm registry.
+⠋ Creating the module from template files✖ Creating the module from template files
+ReferenceError: ejs:31
+    29|   "dependencies": {},
+    30|   "devDependencies": {
+ >> 31| <% if (usesExpoUI) { -%>
+    32|     "@expo/ui": "^56.0.10",
+    33| <% } -%>
+    34|     "@babel/core": "^7.26.0",
+
+usesExpoUI is not defined
+    at eval (eval at compile (/Users/lucas/Library/Caches/pnpm/dlx/fefdb94f73d165dca69fc0981b80d635a4c21e029a2c5447dd9ad9368cd2c2c6/19e9f9cb5b8-f6b6/node_modules/.pnpm/ejs@3.1.10/node_modules/ejs/lib/ejs.js:673:12), <anonymous>:42:8)
+    at anonymous (/Users/lucas/Library/Caches/pnpm/dlx/fefdb94f73d165dca69fc0981b80d635a4c21e029a2c5447dd9ad9368cd2c2c6/19e9f9cb5b8-f6b6/node_modules/.pnpm/ejs@3.1.10/node_modules/ejs/lib/ejs.js:703:17)
+    at exports.render (/Users/lucas/Library/Caches/pnpm/dlx/fefdb94f73d165dca69fc0981b80d635a4c21e029a2c5447dd9ad9368cd2c2c6/19e9f9cb5b8-f6b6/node_modules/.pnpm/ejs@3.1.10/node_modules/ejs/lib/ejs.js:425:37)
+    at createModuleFromTemplate (/Users/lucas/Library/Caches/pnpm/dlx/fefdb94f73d165dca69fc0981b80d635a4c21e029a2c5447dd9ad9368cd2c2c6/19e9f9cb5b8-f6b6/node_modules/.pnpm/create-expo-module@1.0.15/node_modules/create-expo-module/build/create-expo-module.js:296:47)
+    at async /Users/lucas/Library/Caches/pnpm/dlx/fefdb94f73d165dca69fc0981b80d635a4c21e029a2c5447dd9ad9368cd2c2c6/19e9f9cb5b8-f6b6/node_modules/.pnpm/create-expo-module@1.0.15/node_modules/create-expo-module/build/create-expo-module.js:129:9
+    at async newStep (/Users/lucas/Library/Caches/pnpm/dlx/fefdb94f73d165dca69fc0981b80d635a4c21e029a2c5447dd9ad9368cd2c2c6/19e9f9cb5b8-f6b6/node_modules/.pnpm/create-expo-module@1.0.15/node_modules/create-expo-module/build/utils/ora.js:19:16)
+    at async Command.main (/Users/lucas/Library/Caches/pnpm/dlx/fefdb94f73d165dca69fc0981b80d635a4c21e029a2c5447dd9ad9368cd2c2c6/19e9f9cb5b8-f6b6/node_modules/.pnpm/create-expo-module@1.0.15/node_modules/create-expo-module/build/create-expo-module.js:128:5) {
+  path: ''
+}
+(exit 1)
